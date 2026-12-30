@@ -84,7 +84,7 @@
     "react-native": "^0.89.0",
     "react-native-builder-bob": "^0.44.0",
     "react-native-webview": "^13.16.1",
-    "typescript": "^6.0.0"
+    "typescript": "^7.0.0"
   },
   "jest": {
     "preset": "@react-native/jest-preset",
