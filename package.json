@@ -65,9 +65,9 @@
     "react-native-webview": "*"
   },
   "devDependencies": {
-    "@react-native/babel-preset": "^0.88.0",
-    "@react-native/jest-preset": "^0.88.0",
-    "@react-native/typescript-config": "^0.88.0",
+    "@react-native/babel-preset": "^0.89.0",
+    "@react-native/jest-preset": "^0.89.0",
+    "@react-native/typescript-config": "^0.89.0",
     "@stylistic/eslint-plugin": "^5.10.0",
     "@testing-library/react-native": "^14.0.0",
     "@types/jest": "^30.0.0",
@@ -81,7 +81,7 @@
     "oxlint-tsgolint": "^7.0.2005",
     "prettier": "^3.8.3",
     "react": "^19.0.0",
-    "react-native": "^0.88.0",
+    "react-native": "^0.89.0",
     "react-native-builder-bob": "^0.44.0",
     "react-native-webview": "^13.16.1",
     "typescript": "^6.0.0"
